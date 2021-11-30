@@ -16,7 +16,7 @@ _import com.getcapacitor.community.speechrecognition.SpeechRecognition;_
  
 _public class MainActivity extends BridgeActivity {_
   _@Override_
-  _public void onCreate(Bundle savedInstanceState) {`_
+  _public void onCreate(Bundle savedInstanceState) {_
     _super.onCreate(savedInstanceState);_
     _registerPlugin(GoogleAuth.class);_
     _registerPlugin(SpeechRecognition.class);_
