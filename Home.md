@@ -1,7 +1,7 @@
 URL de los plugins:
-[https://capacitorjs.com/docs/apis/camera](https://capacitorjs.com/docs/apis/camera)
-[https://github.com/capacitor-community/speech-recognition](https://github.com/capacitor-community/speech-recognition)
-[https://github.com/CodetrixStudio/CapacitorGoogleAuth](https://github.com/CodetrixStudio/CapacitorGoogleAuth)
+### [https://capacitorjs.com/docs/apis/camera](https://capacitorjs.com/docs/apis/camera) 
+### [https://github.com/capacitor-community/speech-recognition](https://github.com/capacitor-community/speech-recognition)
+### [https://github.com/CodetrixStudio/CapacitorGoogleAuth](https://github.com/CodetrixStudio/CapacitorGoogleAuth)
 
 Ojo con el registro en MainActivity.java
 
