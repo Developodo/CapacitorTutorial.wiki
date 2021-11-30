@@ -25,14 +25,14 @@ _}_
 
 
 Comandos:
-ionic start : crear el proyecto
-ionic build : crear carpeta www
-ng add @angular/pwa : añadir compatibilidad para PWA
-ionic cap add android : añadir plataforma android
-ionic serve : probar versión web
-ionic run cap android : probar en dispositivo o emulador
-ionic run cap android -l --external 
-ionic cap sync : actualizar tras instalar plugin
-ionic cap open : abrir en Android Studio
-ionic build --prod : crear PWA
-ionic cap build android : crear APK
+### ionic start : crear el proyecto
+### ionic build : crear carpeta www
+### ng add @angular/pwa : añadir compatibilidad para PWA
+### ionic cap add android : añadir plataforma android
+### ionic serve : probar versión web
+### ionic run cap android : probar en dispositivo o emulador
+### ionic run cap android -l --external 
+### ionic cap sync : actualizar tras instalar plugin
+### ionic cap open : abrir en Android Studio
+### ionic build --prod : crear PWA
+### ionic cap build android : crear APK
