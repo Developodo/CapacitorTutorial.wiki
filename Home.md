@@ -1,3 +1,5 @@
+VideoTutoriales: [https://youtube.com/playlist?list=PLuF0YXOhsccBr-5g-GZViBzJZCG_XpbJk](https://youtube.com/playlist?list=PLuF0YXOhsccBr-5g-GZViBzJZCG_XpbJk)
+
 URL de los plugins:
 ### [https://capacitorjs.com/docs/apis/camera](https://capacitorjs.com/docs/apis/camera) 
 ### [https://github.com/capacitor-community/speech-recognition](https://github.com/capacitor-community/speech-recognition)
