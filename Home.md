@@ -36,3 +36,6 @@ Comandos:
 ### ionic cap open : abrir en Android Studio
 ### ionic build --prod : crear PWA
 ### ionic cap build android : crear APK
+
+
+[RELEASE APK](https://github.com/Developodo/CapacitorTutorial/releases/tag/Alpha)
