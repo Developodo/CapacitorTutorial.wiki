@@ -5,23 +5,23 @@ URL de los plugins:
 
 Ojo con el registro en MainActivity.java
 
-_package com.developodo.CapacitorTutorial;_
+##### _package com.developodo.CapacitorTutorial;_
 
-_import android.os.Bundle;_
-_import com.getcapacitor.BridgeActivity;_
-_import com.getcapacitor.Plugin;_
-_import java.util.ArrayList;_
-_import com.codetrixstudio.capacitor.GoogleAuth.GoogleAuth;_
-_import com.getcapacitor.community.speechrecognition.SpeechRecognition;_
- 
-_public class MainActivity extends BridgeActivity {_
-  _@Override_
-  _public void onCreate(Bundle savedInstanceState) {_
-    _super.onCreate(savedInstanceState);_
-    _registerPlugin(GoogleAuth.class);_
-    _registerPlugin(SpeechRecognition.class);_
-  _}_
-_}_
+##### _import android.os.Bundle;_
+##### _import com.getcapacitor.BridgeActivity;_
+##### _import com.getcapacitor.Plugin;_
+##### _import java.util.ArrayList;_
+##### _import com.codetrixstudio.capacitor.GoogleAuth.GoogleAuth;_
+##### _import com.getcapacitor.community.speechrecognition.SpeechRecognition;_
+#####  
+##### _public class MainActivity extends BridgeActivity {_
+#####   _@Override_
+#####   _public void onCreate(Bundle savedInstanceState) {_
+#####     _super.onCreate(savedInstanceState);_
+#####     _registerPlugin(GoogleAuth.class);_
+#####     _registerPlugin(SpeechRecognition.class);_
+#####   _}_
+##### _}_
 
 
 Comandos:
